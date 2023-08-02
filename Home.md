@@ -22,14 +22,3 @@
 - 관리자 : 구독 테이터를 수집하고 분석하여 선호도와 구매 패턴 등을 파악,
 마케팅 전략을 개선하고 개인화된 서비스를 제공 가능
 구독 서비스를 기반으로 추후 플랫폼의 사업 확장 가능성
-
-## 🛠️ 사용 기술 및 라이브러리
-
----
-
-- JAVA, JSP, SpringBoot
-- HTML, CSS, JavaScript, JQuery
-- Oracle DB
-- Git, GitHub, IntelliJ, SourceTree
-- 썸머노트api, Daum주소api, 카카오결제api, 캘린더api, 문자메세지전송api,
-차트api, 네이버/카카오로그인api
